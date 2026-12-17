@@ -2,8 +2,8 @@
 Shared fixtures and puzzle data for the test suite.
 
 Puzzles are loaded from src/test/puzzles/. Each puzzle pair is two files:
-  <name>.txt       — unsolved grid (one row per line, '.' for empty)
-  <name>_solved.txt — expected solution
+  <name>.txt - unsolved grid (one row per line, '.' for empty)
+  <name>_solved.txt - expected solution
 """
 import pathlib
 import pytest

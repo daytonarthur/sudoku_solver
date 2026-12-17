@@ -3,6 +3,7 @@ Pencil mark logic and strategies.
 """
 from .board import Board, Cell
 
+
 def update_pencil(board:Board) -> None:
     """Update pencil marks for the entire board."""
     for row in range(board.n):

@@ -4,7 +4,7 @@ Sudoku solver orchestrator.
 import logging
 from typing import Callable
 
-from .board import Board, is_solved
+from .board import Board, init_board, is_solved
 from .strategies import last_digit, naked_single, hidden_single
 
 logger = logging.getLogger(__name__)
@@ -45,6 +45,16 @@ def solve(board: Board) -> Board:
 
         else:
             # completed loop with no progress
-            logger.warning("Board cannot be solved with current logic!")
+            logger.debug("Board cannot be solved with current logic!")
             return board
     return board
+
+
+def solve_puzzle(puzzle_data: list[str]) -> Board:
+    """Solve a puzzle and return the Board."""
+    board = Board(len(puzzle_data))
+    init_board(board, puzzle_data)
+    logger.debug("Initial board:\n%s", board)
+    solved = solve(board)
+    logger.debug("Solved board:\n%s", solved)
+    return solved

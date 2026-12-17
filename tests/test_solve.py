@@ -2,9 +2,9 @@
 End-to-end solver tests.
 """
 import pytest
+from conftest import PUZZLES
 from sudoku_solver.board import Board, init_board
 from sudoku_solver.solve import solve
-from conftest import PUZZLES
 
 
 @pytest.mark.parametrize("puzzle", PUZZLES.values(), ids=PUZZLES.keys())
