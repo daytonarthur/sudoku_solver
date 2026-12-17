@@ -1,6 +1,6 @@
 # sudoku_solver
 
-A logical sudoku solver that works for any perfect-square board size (4×4, 9×9, 16×16, ...)
+A logical sudoku solver that works for any perfect-square board size (4x4, 9x9, 16x16, ...)
 
 Current Supported Strategies: Last digit, naked single, hidden single, locked candidates.
 

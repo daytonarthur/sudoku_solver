@@ -1,2 +1,24 @@
-[tool.pytest.ini_options]
-pythonpath = ["."]
+[build-system]
+requires = ["uv_build>=0.13,<0.14"]
+build-backend = "uv_build"
+
+[project]
+name = "sudoku-solver"
+version = "2026.1.0"
+dependencies = [
+
+]
+requires-python = ">= 3.10"
+authors = [
+    {name = "Arthur Dayton", email = "daytonarthur98@gmail.com"},
+    ]
+description = "A simple, logical sudoku solver."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE",]
+
+[project.scripts]
+sudoku-solver = "sudoku_solver.cli:cli"
+
+[dependency-groups]
+dev = ["pytest>=8"]

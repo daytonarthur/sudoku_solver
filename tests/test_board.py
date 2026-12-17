@@ -1,8 +1,8 @@
 """
 Tests for Board and Cell.
 """
-from sudoku_solver.board import Board, init_board, is_solved
 from conftest import PUZZLES
+from sudoku_solver.board import Board, init_board, is_solved
 
 
 def test_board_dimensions() -> None:
